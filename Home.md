@@ -1,4 +1,4 @@
-# [各大顶会论文](../../wiki/各大顶会论文)
+# [各大顶会论文](../../Robin/wiki/各大顶会论文)
 * 主要包括ACL/EMNLP/IJCAI/COLING/KDD/AAAI等
 
 # 各种数据集
